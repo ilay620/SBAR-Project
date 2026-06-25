@@ -4,6 +4,7 @@
 
 # Repository metadata
 !.gitignore
+!README.md
 
 # Final submission package root
 !sbar_handover_completeness/
