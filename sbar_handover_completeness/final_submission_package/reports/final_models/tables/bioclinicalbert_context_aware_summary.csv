@@ -1,0 +1,2 @@
+model,item_state_macro_f1,missing_micro_f1,missing_macro_f1,missing_exact_match,under_micro_f1,under_macro_f1,under_exact_match,safety_missing_recall,safety_missing_f1,score_mae,score_spearman,class_accuracy,class_balanced_accuracy,class_macro_f1
+bioclinicalbert_context_aware,0.4992288788335719,0.6958399309054268,0.3774924296584663,0.12955465587044535,0.5938623168371578,0.46203619752625086,0.21592442645074225,0.6947890818858561,0.6791171477079796,0.086370198109521,0.8464550683627087,0.7530364372469636,0.7520919165788381,0.7410266786186878

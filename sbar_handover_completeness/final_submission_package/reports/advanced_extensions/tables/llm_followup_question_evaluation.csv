@@ -1,0 +1,421 @@
+example_id,predicted_items,deterministic_questions,llm_response,parse_success,item_coverage,invalid_item_rate,duplicate_question_rate,question_mark_rate
+note_0116_03,"[""illness_severity"", ""code_status"", ""allergies"", ""anticoagulation_monitoring_plan"", ""high_risk_medication_plan""]","[""Please clarify the handover information about illness severity."", ""What is the patient's code status?"", ""Does the patient have any clinically relevant allergies?"", ""What anticoagulation or bleeding monitoring is required?"", ""What monitoring or hold parameters apply to high-risk medications?""]","{
+  ""questions"": [
+    {
+      ""item"": ""illness_severity"",
+      ""question"": ""What specific criteria support the assessment of moderate illness severity in this patient?""
+    },
+    {
+      ""item"": ""code_status"",
+      ""question"": ""What is the current code status and how does it align with the patient's clinical stability?""
+    },
+    {
+      ""item"": ""allergies"",
+      ""question"": ""Are there any medications or interventions to be avoided due to the documented penicillin allergy?""
+    },
+    {
+      ""item"": ""anticoagulation_monitoring_plan"",
+      ""question"": ""Is there an anticoagulation therapy in place or planned, and if so, what monitoring plan is required?""
+    },
+    {
+      ""item"": ""high_risk_medication_plan"",
+      ""question"": ""Is there a high-risk medication being administered, and if so, what plan is in place to monitor for adverse effects?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0309_09,"[""illness_severity"", ""allergies"", ""anticoagulation_monitoring_plan"", ""high_risk_medication_plan"", ""followup_time_required""]","[""Please clarify the handover information about illness severity."", ""Does the patient have any clinically relevant allergies?"", ""What anticoagulation or bleeding monitoring is required?"", ""What monitoring or hold parameters apply to high-risk medications?"", ""When should the pending task or reassessment be completed?""]","{
+  ""questions"": [
+    {
+      ""item"": ""illness_severity"",
+      ""question"": ""What specific clinical indicators support the assessment of moderate illness severity in this patient?""
+    },
+    {
+      ""item"": ""allergies"",
+      ""question"": ""Are there any medications or interventions to be avoided due to the documented penicillin allergy?""
+    },
+    {
+      ""item"": ""anticoagulation_monitoring_plan"",
+      ""question"": ""What parameters will be monitored to ensure safe continuation of apixaban therapy?""
+    },
+    {
+      ""item"": ""high_risk_medication_plan"",
+      ""question"": ""Is there a plan in place to manage or adjust high-risk medications in light of the patient's renal and cardiac status?""
+    },
+    {
+      ""item"": ""followup_time_required"",
+      ""question"": ""What specific clinical or laboratory parameters will be reassessed daily during the follow-up period?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0347_07,"[""code_status"", ""allergies"", ""anticoagulation_monitoring_plan"", ""high_risk_medication_plan"", ""recent_medication_change""]","[""What is the patient's code status?"", ""Does the patient have any clinically relevant allergies?"", ""What anticoagulation or bleeding monitoring is required?"", ""What monitoring or hold parameters apply to high-risk medications?"", ""Please clarify the handover information about recent medication change.""]","{
+  ""questions"": [
+    {
+      ""item"": ""code_status"",
+      ""question"": ""What is the patient's code status, and has it been confirmed with family?""
+    },
+    {
+      ""item"": ""allergies"",
+      ""question"": ""Are there any known drug allergies that could impact current or planned medications?""
+    },
+    {
+      ""item"": ""anticoagulation_monitoring_plan"",
+      ""question"": ""Is there an anticoagulation therapy or monitoring plan in place, given the patient's risk of placental abruption?""
+    },
+    {
+      ""item"": ""high_risk_medication_plan"",
+      ""question"": ""Is there a plan in place to manage high-risk medications such as magnesium sulfate, considering the risk of falls and side effects?""
+    },
+    {
+      ""item"": ""recent_medication_change"",
+      ""question"": ""What was the rationale for the recent increase in labetalol dose, and has it been monitored for adverse effects?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0267_06,"[""high_risk_medication_plan"", ""current_stability"", ""contingency_plan""]","[""What monitoring or hold parameters apply to high-risk medications?"", ""Please clarify the handover information about current stability."", ""What should the receiving team do if the patient deteriorates?""]","{
+  ""questions"": [
+    {
+      ""item"": ""high_risk_medication_plan"",
+      ""question"": ""What specific monitoring parameters are in place to track potassium and renal function due to the current diuretic and ACE inhibitor regimen?""
+    },
+    {
+      ""item"": ""current_stability"",
+      ""question"": ""What are the key clinical indicators confirming the patient's current stability despite mild tachycardia and elevated blood pressure?""
+    },
+    {
+      ""item"": ""contingency_plan"",
+      ""question"": ""What are the defined criteria for transfer to the ICU, as outlined in the handover note?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0349_04,"[""illness_severity"", ""allergies"", ""anticoagulation_monitoring_plan"", ""high_risk_medication_plan"", ""followup_time_required""]","[""Please clarify the handover information about illness severity."", ""Does the patient have any clinically relevant allergies?"", ""What anticoagulation or bleeding monitoring is required?"", ""What monitoring or hold parameters apply to high-risk medications?"", ""When should the pending task or reassessment be completed?""]","{
+  ""questions"": [
+    {
+      ""item"": ""illness_severity"",
+      ""question"": ""What specific criteria support the classification of illness severity as moderate?""
+    },
+    {
+      ""item"": ""allergies"",
+      ""question"": ""What is the exact nature of the patient's allergy to penicillin?""
+    },
+    {
+      ""item"": ""anticoagulation_monitoring_plan"",
+      ""question"": ""Is there an anticoagulation therapy currently being administered or planned, and if so, what is the monitoring plan?""
+    },
+    {
+      ""item"": ""high_risk_medication_plan"",
+      ""question"": ""Are there any high-risk medications being used or considered, and what is the plan to manage associated risks?""
+    },
+    {
+      ""item"": ""followup_time_required"",
+      ""question"": ""What clinical indicators or lab results would trigger an earlier than 24-hour follow-up?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0179_10,"[""high_risk_medication_plan"", ""current_stability"", ""contingency_plan""]","[""What monitoring or hold parameters apply to high-risk medications?"", ""Please clarify the handover information about current stability."", ""What should the receiving team do if the patient deteriorates?""]","{
+  ""questions"": [
+    {
+      ""item"": ""high_risk_medication_plan"",
+      ""question"": ""Is there a plan in place to manage high-risk medications given the patient's current asthma exacerbation and use of oral prednisone?""
+    },
+    {
+      ""item"": ""current_stability"",
+      ""question"": ""What specific indicators confirm the patient's current respiratory stability despite ongoing asthma exacerbation?""
+    },
+    {
+      ""item"": ""contingency_plan"",
+      ""question"": ""What steps are outlined to escalate care if the patient's respiratory status worsens within the next 4 hours?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0037_09,"[""allergies"", ""current_stability"", ""pain_control_plan""]","[""Does the patient have any clinically relevant allergies?"", ""Please clarify the handover information about current stability."", ""Please clarify the handover information about pain control plan.""]","{
+  ""questions"": [
+    {
+      ""item"": ""allergies"",
+      ""question"": ""Does the patient have any known drug allergies that could impact the use of labetalol or magnesium sulfate?""
+    },
+    {
+      ""item"": ""current_stability"",
+      ""question"": ""What are the current vital signs, and how do they compare to baseline in terms of blood pressure and fetal heart rate trends?""
+    },
+    {
+      ""item"": ""pain_control_plan"",
+      ""question"": ""Is there a plan in place to manage maternal pain should the patient require emergency delivery or increased mobility due to magnesium sulfate side effects?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0489_03,"[""illness_severity"", ""code_status"", ""allergies"", ""active_anticoagulation"", ""high_risk_medication_plan""]","[""Please clarify the handover information about illness severity."", ""What is the patient's code status?"", ""Does the patient have any clinically relevant allergies?"", ""Is the patient currently receiving or holding anticoagulation?"", ""What monitoring or hold parameters apply to high-risk medications?""]","{
+  ""questions"": [
+    {
+      ""item"": ""illness_severity"",
+      ""question"": ""What specific clinical indicators support the assessment of moderate illness severity in this patient?""
+    },
+    {
+      ""item"": ""code_status"",
+      ""question"": ""What is the current code status, and how does it align with the patient's clinical stability and condition?""
+    },
+    {
+      ""item"": ""allergies"",
+      ""question"": ""Are there any medications or interventions that need to be avoided due to the patient's known penicillin allergy?""
+    },
+    {
+      ""item"": ""active_anticoagulation"",
+      ""question"": ""Is there any indication of active anticoagulation therapy being administered or required in this patient's current condition?""
+    },
+    {
+      ""item"": ""high_risk_medication_plan"",
+      ""question"": ""Are there any high-risk medications being used or planned that require specific monitoring or safety measures?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0286_07,"[""allergies"", ""high_risk_medication_plan""]","[""Does the patient have any clinically relevant allergies?"", ""What monitoring or hold parameters apply to high-risk medications?""]","{
+  ""questions"": [
+    {
+      ""item"": ""allergies"",
+      ""question"": ""Does the patient have any known drug allergies that need to be considered with upcoming anticoagulant or other medication administration?""
+    },
+    {
+      ""item"": ""high_risk_medication_plan"",
+      ""question"": ""What is the plan to manage bleeding risk if apixaban is resumed after 48 hours, given the patient's history of stroke and use of anticoagulation?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0171_06,"[""allergies"", ""anticoagulation_monitoring_plan"", ""high_risk_medication_plan"", ""followup_time_required"", ""current_stability""]","[""Does the patient have any clinically relevant allergies?"", ""What anticoagulation or bleeding monitoring is required?"", ""What monitoring or hold parameters apply to high-risk medications?"", ""When should the pending task or reassessment be completed?"", ""Please clarify the handover information about current stability.""]","{
+  ""questions"": [
+    {
+      ""item"": ""allergies"",
+      ""question"": ""What is the patient's known allergy and how might it impact current or planned medications?""
+    },
+    {
+      ""item"": ""anticoagulation_monitoring_plan"",
+      ""question"": ""What specific plan is in place to monitor anticoagulation therapy in this patient?""
+    },
+    {
+      ""item"": ""high_risk_medication_plan"",
+      ""question"": ""Is there a documented plan for managing high-risk medications, such as those with potential for adverse interactions or bleeding?""
+    },
+    {
+      ""item"": ""followup_time_required"",
+      ""question"": ""What is the scheduled frequency and responsibility for follow-up assessments with the surgical team?""
+    },
+    {
+      ""item"": ""current_stability"",
+      ""question"": ""Based on current vitals and clinical status, what specific parameters indicate the patient's current stability?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0289_06,"[""illness_severity"", ""allergies"", ""anticoagulation_monitoring_plan"", ""high_risk_medication_plan"", ""followup_time_required""]","[""Please clarify the handover information about illness severity."", ""Does the patient have any clinically relevant allergies?"", ""What anticoagulation or bleeding monitoring is required?"", ""What monitoring or hold parameters apply to high-risk medications?"", ""When should the pending task or reassessment be completed?""]","{
+  ""questions"": [
+    {
+      ""item"": ""illness_severity"",
+      ""question"": ""Given the patient's ongoing mild dyspnea on exertion and persistent peripheral edema, what specific indicators support the classification of illness severity as serious?""
+    },
+    {
+      ""item"": ""allergies"",
+      ""question"": ""What medications or interventions should be avoided in this patient based on her documented penicillin allergy?""
+    },
+    {
+      ""item"": ""anticoagulation_monitoring_plan"",
+      ""question"": ""What parameters should be monitored to ensure safe anticoagulation management given the patient's moderate bleeding risk and recent dose adjustment of apixaban?""
+    },
+    {
+      ""item"": ""high_risk_medication_plan"",
+      ""question"": ""What specific high-risk medications are currently prescribed, and what safety measures are in place to mitigate associated risks?""
+    },
+    {
+      ""item"": ""followup_time_required"",
+      ""question"": ""What clinical indicators or scheduled tests determine the timing of the next cardiology consult in 24 hours?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0044_02,"[""allergies"", ""high_risk_medication_plan"", ""fall_risk"", ""delirium_risk"", ""contingency_plan""]","[""Does the patient have any clinically relevant allergies?"", ""What monitoring or hold parameters apply to high-risk medications?"", ""Please clarify the handover information about fall risk."", ""Please clarify the handover information about delirium risk."", ""What should the receiving team do if the patient deteriorates?""]","{
+  ""questions"": [
+    {
+      ""item"": ""allergies"",
+      ""question"": ""Does the patient have any known drug allergies?""
+    },
+    {
+      ""item"": ""high_risk_medication_plan"",
+      ""question"": ""What is the plan for monitoring anticoagulation-related bleeding risks?""
+    },
+    {
+      ""item"": ""fall_risk"",
+      ""question"": ""What measures are in place to mitigate the patient's moderate fall risk?""
+    },
+    {
+      ""item"": ""delirium_risk"",
+      ""question"": ""Is there a plan to monitor for signs of delirium given the patient's postoperative status?""
+    },
+    {
+      ""item"": ""contingency_plan"",
+      ""question"": ""What is the contingency plan if the patient develops signs of infection or bleeding?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0270_08,"[""illness_severity"", ""code_status"", ""allergies"", ""active_anticoagulation"", ""anticoagulation_monitoring_plan""]","[""Please clarify the handover information about illness severity."", ""What is the patient's code status?"", ""Does the patient have any clinically relevant allergies?"", ""Is the patient currently receiving or holding anticoagulation?"", ""What anticoagulation or bleeding monitoring is required?""]","{
+  ""questions"": [
+    {
+      ""item"": ""illness_severity"",
+      ""question"": ""What specific clinical indicators support the assessment of serious illness severity in this patient?""
+    },
+    {
+      ""item"": ""code_status"",
+      ""question"": ""What is the current code status, and is it consistent with the patient's clinical condition and risk factors?""
+    },
+    {
+      ""item"": ""allergies"",
+      ""question"": ""Are there any documented allergies that could impact future medication choices or interventions?""
+    },
+    {
+      ""item"": ""active_anticoagulation"",
+      ""question"": ""Is active anticoagulation currently indicated based on the patient's clinical status and comorbidities?""
+    },
+    {
+      ""item"": ""anticoagulation_monitoring_plan"",
+      ""question"": ""Is an anticoagulation monitoring plan in place or required given the patient's current condition and history?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0099_08,"[""allergies"", ""contingency_plan""]","[""Does the patient have any clinically relevant allergies?"", ""What should the receiving team do if the patient deteriorates?""]","{
+  ""questions"": [
+    {
+      ""item"": ""allergies"",
+      ""question"": ""Does the patient have any known drug allergies that could impact current or planned therapy?""
+    },
+    {
+      ""item"": ""contingency_plan"",
+      ""question"": ""What is the plan if the patient's oxygen saturation drops below 90% or respiratory status worsens despite current management?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0350_10,"[""anticoagulation_monitoring_plan"", ""high_risk_medication_plan"", ""followup_time_required"", ""current_stability"", ""contingency_plan""]","[""What anticoagulation or bleeding monitoring is required?"", ""What monitoring or hold parameters apply to high-risk medications?"", ""When should the pending task or reassessment be completed?"", ""Please clarify the handover information about current stability."", ""What should the receiving team do if the patient deteriorates?""]","{
+  ""questions"": [
+    {
+      ""item"": ""anticoagulation_monitoring_plan"",
+      ""question"": ""What is the plan for monitoring apixaban levels and assessing bleeding risk in this patient?""
+    },
+    {
+      ""item"": ""high_risk_medication_plan"",
+      ""question"": ""What specific measures are in place to manage the risk of bleeding associated with apixaban in this patient?""
+    },
+    {
+      ""item"": ""followup_time_required"",
+      ""question"": ""What is the scheduled follow-up time for this patient after discharge or next clinical assessment?""
+    },
+    {
+      ""item"": ""current_stability"",
+      ""question"": ""What specific parameters will be used to determine if the patient remains stable or requires escalation of care?""
+    },
+    {
+      ""item"": ""contingency_plan"",
+      ""question"": ""What is the protocol if the patient shows signs of decompensation or requires transfer to ICU?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0430_02,"[""allergies"", ""infection_concern""]","[""Does the patient have any clinically relevant allergies?"", ""Please clarify the handover information about infection concern.""]","{
+  ""questions"": [
+    {
+      ""item"": ""allergies"",
+      ""question"": ""Does the patient have any known drug allergies that need to be confirmed or avoided given her current medications?""
+    },
+    {
+      ""item"": ""infection_concern"",
+      ""question"": ""Are there any signs or symptoms of urinary tract infection in the patient that should be assessed or monitored?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0430_06,"[""illness_severity"", ""allergies"", ""anticoagulation_monitoring_plan"", ""high_risk_medication_plan"", ""followup_time_required""]","[""Please clarify the handover information about illness severity."", ""Does the patient have any clinically relevant allergies?"", ""What anticoagulation or bleeding monitoring is required?"", ""What monitoring or hold parameters apply to high-risk medications?"", ""When should the pending task or reassessment be completed?""]","{
+  ""questions"": [
+    {
+      ""item"": ""illness_severity"",
+      ""question"": ""Given the patient's history of ischemic cardiomyopathy and reduced ejection fraction, what specific indicators support the classification of illness severity as serious?""
+    },
+    {
+      ""item"": ""allergies"",
+      ""question"": ""Is there any documented history of adverse drug reactions or hypersensitivity in this patient that would impact current or future medication safety?""
+    },
+    {
+      ""item"": ""anticoagulation_monitoring_plan"",
+      ""question"": ""What specific parameters are being monitored daily to ensure safe anticoagulation management in this patient?""
+    },
+    {
+      ""item"": ""high_risk_medication_plan"",
+      ""question"": ""What interventions are in place to mitigate the risk associated with high-risk medications, such as anticoagulants and diuretics, in this patient?""
+    },
+    {
+      ""item"": ""followup_time_required"",
+      ""question"": ""What specific follow-up actions or specialist consultations are scheduled within the next 24 hours to ensure continuity of care?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0399_02,"[""allergies"", ""high_risk_medication_plan"", ""followup_time_required"", ""fall_risk"", ""infection_concern""]","[""Does the patient have any clinically relevant allergies?"", ""What monitoring or hold parameters apply to high-risk medications?"", ""When should the pending task or reassessment be completed?"", ""Please clarify the handover information about fall risk."", ""Please clarify the handover information about infection concern.""]","{
+  ""questions"": [
+    {
+      ""item"": ""allergies"",
+      ""question"": ""Does the patient have any known drug allergies that require avoidance with current medications?""
+    },
+    {
+      ""item"": ""high_risk_medication_plan"",
+      ""question"": ""Is there a plan in place to manage high-risk medication use, such as corticosteroids, given the patient's history of asthma exacerbations?""
+    },
+    {
+      ""item"": ""followup_time_required"",
+      ""question"": ""What is the recommended follow-up timeline for the patient after discharge to monitor for asthma symptom recurrence or complications?""
+    },
+    {
+      ""item"": ""fall_risk"",
+      ""question"": ""Is the patient at risk for falls based on current condition or mobility status?""
+    },
+    {
+      ""item"": ""infection_concern"",
+      ""question"": ""Is there any indication of active infection that could be contributing to the asthma exacerbation?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0016_10,"[""illness_severity"", ""allergies"", ""anticoagulation_monitoring_plan"", ""high_risk_medication_plan"", ""followup_time_required""]","[""Please clarify the handover information about illness severity."", ""Does the patient have any clinically relevant allergies?"", ""What anticoagulation or bleeding monitoring is required?"", ""What monitoring or hold parameters apply to high-risk medications?"", ""When should the pending task or reassessment be completed?""]","{
+  ""questions"": [
+    {
+      ""item"": ""illness_severity"",
+      ""question"": ""What specific clinical indicators support the assessment of moderate illness severity in this patient?""
+    },
+    {
+      ""item"": ""allergies"",
+      ""question"": ""Are there any known drug allergies that could impact current or planned therapies?""
+    },
+    {
+      ""item"": ""anticoagulation_monitoring_plan"",
+      ""question"": ""Is anticoagulation therapy currently indicated or required in this patient's condition?""
+    },
+    {
+      ""item"": ""high_risk_medication_plan"",
+      ""question"": ""Are there any high-risk medications being used or planned that require specific safety measures?""
+    },
+    {
+      ""item"": ""followup_time_required"",
+      ""question"": ""What is the recommended frequency and type of clinical and lab reassessment required for this patient?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0
+note_0044_09,"[""allergies"", ""high_risk_medication_plan"", ""fall_risk"", ""delirium_risk"", ""contingency_plan""]","[""Does the patient have any clinically relevant allergies?"", ""What monitoring or hold parameters apply to high-risk medications?"", ""Please clarify the handover information about fall risk."", ""Please clarify the handover information about delirium risk."", ""What should the receiving team do if the patient deteriorates?""]","{
+  ""questions"": [
+    {
+      ""item"": ""allergies"",
+      ""question"": ""Does the patient have any known drug allergies?""
+    },
+    {
+      ""item"": ""high_risk_medication_plan"",
+      ""question"": ""What is the plan for monitoring for bleeding in the context of enoxaparin use?""
+    },
+    {
+      ""item"": ""fall_risk"",
+      ""question"": ""What measures are in place to mitigate the patient's moderate fall risk?""
+    },
+    {
+      ""item"": ""delirium_risk"",
+      ""question"": ""Is there a plan to monitor for signs of delirium given the patient's postoperative status?""
+    },
+    {
+      ""item"": ""contingency_plan"",
+      ""question"": ""What is the contingency plan if the patient's abdominal pain worsens or signs of bile leak develop?""
+    }
+  ]
+}",1,1.0,0.0,0.0,1.0

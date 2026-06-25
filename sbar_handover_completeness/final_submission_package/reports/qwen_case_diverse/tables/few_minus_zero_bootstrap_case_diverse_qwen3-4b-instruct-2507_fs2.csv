@@ -1,0 +1,2 @@
+mean_difference,ci_low,ci_high,resampling_unit,n_unique_cases
+0.15897241850870228,0.05754803503515517,0.25790342555879875,case_id,60

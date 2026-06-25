@@ -1,0 +1,4 @@
+low_threshold,high_threshold,low_n,medium_n,high_n
+0.45,0.8,763,2748,1441
+0.5,0.85,1029,2880,1043
+0.55,0.9,1420,2796,736

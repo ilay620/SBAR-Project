@@ -1,0 +1,3 @@
+mode,mean_true_missing_count,mean_predicted_missing_count,mean_true_under_specified_count,mean_predicted_under_specified_count
+zero_shot,4.683333333333334,6.816666666666666,2.8666666666666667,4.766666666666667
+few_shot,4.683333333333334,10.5,2.8666666666666667,1.8

@@ -1,0 +1,9 @@
+department,examples,cases,mean_score,median_score,mean_missing,mean_under
+internal_medicine,1246,125,0.665,0.674,5.284,2.938
+orthopedics,745,75,0.655,0.656,5.005,2.933
+surgery,741,75,0.672,0.679,5.101,3.13
+cardiology,498,50,0.67,0.679,5.032,2.653
+neurology,498,50,0.644,0.629,5.355,2.707
+emergency_observation,492,50,0.669,0.667,4.388,2.421
+pediatrics,489,50,0.685,0.708,3.728,2.325
+obstetrics_gynecology,243,25,0.701,0.731,3.848,3.049

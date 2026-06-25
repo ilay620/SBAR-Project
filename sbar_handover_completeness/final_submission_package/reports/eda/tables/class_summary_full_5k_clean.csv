@@ -1,0 +1,4 @@
+completeness_class,examples,mean_score,median_score,mean_missing_safety
+high,1043,0.937,0.938,0.493
+low,1029,0.373,0.387,6.587
+medium,2880,0.674,0.673,3.65

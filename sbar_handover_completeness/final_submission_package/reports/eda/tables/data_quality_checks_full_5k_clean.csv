@@ -1,0 +1,17 @@
+check,value
+n_examples,4952.0
+n_unique_example_ids,4952.0
+n_cases,500.0
+validation_error_count,0.0
+empty_model_text,0.0
+duplicate_note_groups,49.0
+duplicate_note_rows,102.0
+label_leakage_hits,0.0
+phi_like_hits,0.0
+placeholder_hits,0.0
+min_word_count,27.0
+median_word_count,53.0
+max_word_count,209.0
+min_score,0.133
+median_score,0.673
+max_score,1.0

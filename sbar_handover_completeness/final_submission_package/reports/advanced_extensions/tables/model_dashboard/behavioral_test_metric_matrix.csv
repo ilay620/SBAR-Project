@@ -1,0 +1,6 @@
+test,n,state_agreement,class_agreement,mean_absolute_score_change,expected_direction_success,score_non_increase_rate,score_non_decrease_rate,mean_within_case_spearman
+formatting_preservation,741,0.9902465955097534,0.9811066126855601,0.006998189558972651,,,,
+irrelevant_distractor,741,0.9662618083670715,0.9406207827260459,0.022411515112342684,,,,
+safety_item_sentence_deletion,300,,,-0.061905187477089306,0.33,0.95,,
+grounded_missing_item_restoration,300,,,0.09025406702872764,0.51,,0.9833333333333333,
+within_case_ranking,75,,,,1.0,,,0.8741473030186981

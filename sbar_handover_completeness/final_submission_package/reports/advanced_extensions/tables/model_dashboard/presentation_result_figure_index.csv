@@ -1,0 +1,6 @@
+figure,purpose,same_evaluation_set
+01_same_test_class_macro_f1.png,Main supervised and hierarchical model comparison,True
+02_same_test_metric_heatmap.png,Multi-task comparison across same-test models,True
+03_qwen_prompt_baselines.png,Zero-shot versus few-shot prompting,False
+04_hierarchical_metric_heatmap.png,Requiredness-first experiment,True
+05_behavioral_test_heatmap.png,Model robustness beyond ordinary accuracy,True

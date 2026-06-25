@@ -1,0 +1,6 @@
+metric,value
+score_note_length_spearman,0.3103180363366784
+score_missing_count_spearman,-0.9212254555827663
+score_under_specified_count_spearman,-0.5301444648713641
+score_safety_missing_count_spearman,-0.9029915003930186
+note_length_missing_count_spearman,-0.37824135622110816

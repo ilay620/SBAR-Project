@@ -1,0 +1,4 @@
+split,examples,cases,mean_score,low,medium,high
+test,741,75,0.671,147,426,168
+train,3465,350,0.668,719,2015,731
+validation,746,75,0.66,163,439,144

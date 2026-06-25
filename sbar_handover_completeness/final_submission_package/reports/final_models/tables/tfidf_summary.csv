@@ -1,0 +1,2 @@
+model,class_accuracy,class_balanced_accuracy,class_macro_f1,missing_micro_f1,missing_macro_f1,safety_missing_recall
+tfidf_note_class,0.7246963562753036,0.7186332279390629,0.7108241253583456,0.6987545407368967,0.53184313506093,0.7424317617866005

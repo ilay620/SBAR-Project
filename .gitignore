@@ -1,0 +1,33 @@
+# Ignore everything by default. The repository should contain only the
+# final-submission artifacts a reviewer needs.
+*
+
+# Repository metadata
+!.gitignore
+
+# Final submission package root
+!sbar_handover_completeness/
+!sbar_handover_completeness/final_submission_package/
+!sbar_handover_completeness/final_submission_package/PACKAGE_CONTENTS.csv
+
+# Executed final notebooks
+!sbar_handover_completeness/final_submission_package/notebooks/
+!sbar_handover_completeness/final_submission_package/notebooks/completed/
+!sbar_handover_completeness/final_submission_package/notebooks/completed/*.ipynb
+
+# Final data files
+!sbar_handover_completeness/final_submission_package/data/
+!sbar_handover_completeness/final_submission_package/data/*.csv
+!sbar_handover_completeness/final_submission_package/data/*.jsonl
+!sbar_handover_completeness/final_submission_package/data/*.json
+
+# Figures and result artifacts
+!sbar_handover_completeness/final_submission_package/presentation_figures/
+!sbar_handover_completeness/final_submission_package/presentation_figures/*.png
+
+!sbar_handover_completeness/final_submission_package/reports/
+!sbar_handover_completeness/final_submission_package/reports/**/
+!sbar_handover_completeness/final_submission_package/reports/**/*.csv
+!sbar_handover_completeness/final_submission_package/reports/**/*.jsonl
+!sbar_handover_completeness/final_submission_package/reports/**/*.npz
+!sbar_handover_completeness/final_submission_package/reports/**/*.png

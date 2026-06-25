@@ -1,0 +1,9 @@
+department,test,train,validation
+cardiology,80,348,70
+emergency_observation,70,342,80
+internal_medicine,190,867,189
+neurology,79,349,70
+obstetrics_gynecology,28,176,39
+orthopedics,107,519,119
+pediatrics,77,343,69
+surgery,110,521,110
