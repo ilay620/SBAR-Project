@@ -5,6 +5,7 @@
 # Repository metadata
 !.gitignore
 !README.md
+!presentation.pdf
 
 # Final submission package root
 !sbar_handover_completeness/
